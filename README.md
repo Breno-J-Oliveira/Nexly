@@ -63,7 +63,7 @@ Um SaaS multiempresa para organizar o atendimento e acompanhar o negócio — do
 | [Planos e assinaturas](#planos)        | [Integrações e NexusAuth](#integracoes) | [Documentação](#documentacao)            |
 | [Equipe e contexto acadêmico](#equipe) | [Estrutura do repositório](#estrutura)  | [Roadmap e contribuições](#roadmap)      |
 
-**Primeira visita?** Comece pela visão geral e pelo tour visual. **Vai desenvolver?** Leia arquitetura, instalação e API. **Vai avaliar a entrega?** Consulte os documentos acadêmicos e as evidências.
+**Primeira visita?** Comece pela visão geral e pelo tour visual. **Vai desenvolver?** Leia arquitetura, instalação e API. **Vai avaliar a entrega?** Abra a [documentação acadêmica final (PDF)](docs/documentacao/Nexly_Documentacao_Final.pdf).
 
 ---
 
