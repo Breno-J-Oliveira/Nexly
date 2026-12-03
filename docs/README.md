@@ -1,6 +1,6 @@
 # Documentação do Nexly
 
-A [documentação anterior à atualização das capturas de 29/10/2026](documentacao/historico/Nexly_Documentacao_antes_das_capturas_2026-10-29.docx) foi preservada integralmente para consulta e reutilização. A edição atual continua no arquivo principal, e os demais documentos antigos permanecem nos seus caminhos.
+A [documentação anterior à atualização das capturas de 29/10/2026](documentacao/historico/Nexly_Documentacao_antes_das_capturas_2026-10-29.docx) foi preservada integralmente para consulta e reutilização. A [documentação acadêmica final em PDF](documentacao/Nexly_Documentacao_Final.pdf) é a versão para leitura e entrega. A edição em Word está disponível para edição e consulta.
 
 Esta documentação descreve o código disponível no repositório em 23 de outubro de 2026. Ela distingue implementação, configuração externa e evidência de testes. Uma integração implementada pode permanecer desativada no ambiente publicado.
 
