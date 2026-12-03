@@ -18,6 +18,7 @@ Um SaaS multiempresa para organizar o atendimento e acompanhar o negócio — do
 <p>
   <a href="https://nexly-web.vercel.app"><img src="https://img.shields.io/badge/ACESSAR_O_NEXLY-6366F1?style=for-the-badge&logo=vercel&logoColor=white" alt="Acessar o site do Nexly"></a>
   <a href="#documentacao"><img src="https://img.shields.io/badge/DOCUMENTAÇÃO-111116?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Abrir a área de documentação"></a>
+  <a href="https://canva.link/hxj1jdnv9f96ehh"><img src="https://img.shields.io/badge/APRESENTA%C3%87%C3%83O_CANVA-7D2AE8?style=for-the-badge&logo=canva&logoColor=white" alt="Abrir a apresentação do Nexly no Canva"></a>
   <a href="https://www.figma.com/design/nZXYARpSTmoeK3Gg7P0apb/Nexly?node-id=0-1"><img src="https://img.shields.io/badge/PROTÓTIPO_FIGMA-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Abrir o projeto no Figma"></a>
   <a href="https://app.clickup.com/1600370000006731/v/f/1600370000039761/1600370000035041"><img src="https://img.shields.io/badge/KANBAN_NO_CLICKUP-7B68EE?style=for-the-badge&logo=clickup&logoColor=white" alt="Abrir o quadro Kanban do projeto no ClickUp"></a>
   <a href="#instalacao"><img src="https://img.shields.io/badge/RODAR_LOCALMENTE-181717?style=for-the-badge&logo=gnubash&logoColor=white" alt="Ver a instalação local"></a>
@@ -63,7 +64,7 @@ Um SaaS multiempresa para organizar o atendimento e acompanhar o negócio — do
 | [Planos e assinaturas](#planos)        | [Integrações e NexusAuth](#integracoes) | [Documentação](#documentacao)            |
 | [Equipe e contexto acadêmico](#equipe) | [Estrutura do repositório](#estrutura)  | [Roadmap e contribuições](#roadmap)      |
 
-**Primeira visita?** Comece pela visão geral e pelo tour visual. **Vai desenvolver?** Leia arquitetura, instalação e API. **Vai avaliar a entrega?** Abra a [documentação acadêmica final (PDF)](docs/documentacao/Nexly_Documentacao_Final.pdf).
+**Primeira visita?** Comece pela visão geral e pelo tour visual. **Vai desenvolver?** Leia arquitetura, instalação e API. **Vai avaliar a entrega?** Abra a [documentação acadêmica final (PDF)](docs/documentacao/Nexly_Documentacao_Final.pdf). Veja também a [apresentação em slides](#apresentacao).
 
 ---
 
@@ -450,6 +451,16 @@ Estas imagens foram preservadas como registro da etapa de design. Podem apresent
 A manutenção considera rótulos, foco, teclado, carregamento, mensagens de erro e preferência por movimento reduzido. Essas práticas não equivalem a certificação formal de acessibilidade.
 
 [Voltar ao topo](#topo)
+
+---
+
+<a id="apresentacao"></a>
+
+## Apresentação do Nexly no Canva
+
+Na apresentação acadêmica, a equipe NexusTech vai usar slides para mostrar como o Nexly ajuda pequenos negócios a organizar a rotina. O material vai apresentar o problema que motivou o projeto e mostrar como agenda, estoque e vendas se conectam no dia a dia.
+
+[Ver os slides no Canva](https://canva.link/hxj1jdnv9f96ehh) · [Voltar ao topo](#topo)
 
 ---
 
